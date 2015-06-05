@@ -1,4 +1,3 @@
-### TODO list :
 - [x] add user.
 - [x] edit users.
 - [x] edit profile.
