@@ -5,10 +5,10 @@
 - [x] send birthday SMS.
 - [x] simple feedback.
 - [x] send public SMS.
+- [x] connect to baran bot & solve user validation.
 - [ ] task tree.
 - [ ] education.
 - [ ] Financial.
 - [ ] user list filter with select among them.
 - [ ] fix SMS credit counter.
 - [ ] fix vote counter & result (graphical graph).
-- [ ] connect to baran bot & solve user validation.
